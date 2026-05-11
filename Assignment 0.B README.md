@@ -1,4 +1,5 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2018ab0a-1e55-4315-b065-9196b8028c63" />
+
+
 🚀 Week 11 Assignment: DOM & Dynamic Event Handling
 BK SUNIL | Department of Computer Engineering
 Welcome to my Week 11 lab assignment! This week, I transformed my static business card into an interactive web application by implementing a Dark Mode Toggle using JavaScript and the Document Object Model (DOM).
