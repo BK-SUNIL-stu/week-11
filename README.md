@@ -52,4 +52,4 @@ body.dark-mode {
 As part of the lab requirements, I verified the implementation using the Chrome Developer Console to ensure no "red errors" occurred during event execution.
 
 Status: ✅ Successfully implemented and pushed to GitHub.
-!assignment preview(screenshot.jpeg)
+##!assignment preview(screenshot.jpeg)
